@@ -1,0 +1,4 @@
+◇ injecting env (3) from .env // tip: ⌘ custom filepath { path: '/custom/path/.env' }
+◇ injecting env (0) from .env // tip: ⌘ multiple files { path: ['.env.local', '.env'] }
+Server running on port 5000
+MongoDB Connected: 127.0.0.1
